@@ -52,7 +52,11 @@ ACTIVE_UPLOAD_HASHES: set[str] = set()
 app = FastAPI(title="SmartDocs Invoice Review", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://the-invoice-that-almost-got-paid.vercel.app",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
