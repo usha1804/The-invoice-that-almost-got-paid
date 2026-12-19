@@ -114,7 +114,10 @@ Open [http://127.0.0.1:5173](http://127.0.0.1:5173) in your browser.
 - The UI has no authentication or multi-user authorization.
 - No payment-system integration is included.
 - There is no scheduled document-retention deletion job.
-- No live deployment is currently available. A demo recording is still to be produced.
+- Live AI invoice extraction depends on the Google Gemini API quota.
+  When the available quota is exhausted, new extraction requests may fail.
+  Previously processed invoice records and the review workflow may still
+  be accessible.
 
 ## How I checked it works
 Backend tests:
@@ -159,7 +162,7 @@ Real Gemini checks and automated mocked tests are reported separately in [VERIFI
 - Add deployment, database backup and document-retention controls.
 - Add browser/UI tests and signed PDF/image test evidence.
 
-## Demo: 
+
 ## Demo
 
 - Live Application: https://the-invoice-that-almost-got-paid.vercel.app/
