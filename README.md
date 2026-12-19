@@ -159,4 +159,9 @@ Real Gemini checks and automated mocked tests are reported separately in [VERIFI
 - Add deployment, database backup and document-retention controls.
 - Add browser/UI tests and signed PDF/image test evidence.
 
-## Demo: <link to a 3–5 minute video>
+## Demo: 
+## Demo
+
+- Live Application: https://the-invoice-that-almost-got-paid.vercel.app/
+- Backend API: https://the-invoice-that-almost-got-paid.onrender.com/docs
+- Demo Video: https://youtu.be/tgWUSOXdQkw
